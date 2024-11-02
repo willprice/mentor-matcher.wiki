@@ -2,8 +2,8 @@
 
 ## 28th October 2024
 
-* Install GoLang via `gvm`
-* Build project, run locally
-* Read user stories
-* Add health-check endpoint, and test with the integrated test runner
-* Read around [https://wiki.c2.com/?HexagonalArchitecture](https://wiki.c2.com/?HexagonalArchitecture)
+* Install GoLang via `gvm` ✅ 
+* Build project, run locally ✅ 
+* Read user stories ✅ 
+* Add health-check endpoint, and test with the integrated test runner ✅ 
+* Read around [https://wiki.c2.com/?HexagonalArchitecture](https://wiki.c2.com/?HexagonalArchitecture) 😬 
