@@ -14,3 +14,5 @@
 * Read around [https://wiki.c2.com/?HexagonalArchitecture](https://wiki.c2.com/?HexagonalArchitecture)
 * Create MVP stories
 * Create user profile feature, Sqlite persistence - set/get user name, username, location
+* Read Java persistence API
+* Refresh unit of work
