@@ -11,8 +11,12 @@
 * Go through existing code and find violations of Hexagonal Architecture ✅ 
 
 ## 10th November 2024
-* Read around [https://wiki.c2.com/?HexagonalArchitecture](https://wiki.c2.com/?HexagonalArchitecture)
-* Create MVP stories
-* Create user profile feature, Sqlite persistence - set/get user name, username, location
+* Read around [https://wiki.c2.com/?HexagonalArchitecture](https://wiki.c2.com/?HexagonalArchitecture) ✅ 
+* Create MVP stories ✅ 
+
+## 18th November 2024
+* Create user profile feature, Sqlite persistence - set/get user name, username, location 🏁 
 * Read Java persistence API
 * Refresh unit of work
+* Wireframing
+* Zap logging
